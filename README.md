@@ -1,22 +1,35 @@
-# SearchEngine — дипломный проект
+# 🔍 Поисковый движок
 
-Система поиска по технической спецификации.  
-Проект реализует механизм индексирования и поиска по содержимому страниц, включая лемматизацию, релевантность и генерацию сниппетов.
+## 📌 Описание проекта
 
-## 📦 Стэк технологий
+Java-приложение, реализующее полнотекстовый поиск по локальным HTML-страницам.  
+Поддерживает лемматизацию, релевантность, генерацию сниппетов и индексирование.  
+Разработано в рамках дипломной работы для демонстрации технических навыков и архитектурного подхода.
+
+## 🧰 Стэк технологий
 
 - Java 17
 - Spring Boot
-- Hibernate / JPA
 - Maven
 - PostgreSQL
+- Jsoup
+- Lombok
 - Git / GitHub
 - IntelliJ IDEA
 
-## 🚀 Локальный запуск проекта
-
-### 1. Клонируйте репозиторий
+## 🚀 Инструкция по локальному запуску
 
 ```bash
-git clone https://github.com/Oksana919/searchengine.git
+# Клонируем репозиторий
+git clone https://github.com/ТВОЙ_НИК/searchengine.git
 cd searchengine
+
+# Настраиваем базу данных PostgreSQL
+# Создаём базу данных с именем search_engine
+# Обновляем application.properties:
+spring.datasource.url=jdbc:postgresql://localhost:5432/search_engine
+spring.datasource.username=ВАШ_ЛОГИН
+spring.datasource.password=ВАШ_ПАРОЛЬ
+
+# Запускаем приложение
+mvn spring-boot:run
